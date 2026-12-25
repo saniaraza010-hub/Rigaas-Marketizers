@@ -36,3 +36,17 @@
   background: linear-gradient(135deg, #1877f2, #e1306c);
   color: #fff;
 }
+
+.topbar, .topbar-inner { font-size:12px; }
+.nav a, .nav-cta, .btn { font-size:13px; }
+.eyebrow, .section-label { font-size:11px; }
+.hero-copy>p, .about-copy p, .section-heading>p, .why-copy>p { font-size:15px; }
+.hero-trust b { font-size:13px; }
+.hero-trust small, .under-link { font-size:12px; }
+.principles h3, .service-card h3, .why-list h3 { font-size:17px; }
+.principles p, .service-card p, .why-list p { font-size:13px; }
+.service-card>a { font-size:12px; }
+.hero-buttons { flex-wrap:wrap; }
+
+.service-art.fb-art>span { color:#fff; }
+.service-art.fb-art>b { display:none; }
