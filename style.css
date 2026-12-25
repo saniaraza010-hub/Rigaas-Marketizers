@@ -180,3 +180,6 @@
 .about .principles article>span{position:static;margin:0}
 .about .principles h3{margin:18px 0 8px;padding:0}
 .about .principles p{padding:0}
+
+.wa-float{position:fixed;left:20px;bottom:20px;z-index:99;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0003}
+.wa-button{display:inline-block;margin:14px 0;padding:14px 20px;border-radius:8px;background:#25d366;color:#0f1e3d;font-weight:700}
