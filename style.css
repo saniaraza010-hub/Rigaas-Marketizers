@@ -54,3 +54,25 @@
 .services-grid .service-cta { grid-column:1 / -1; min-height:0; align-items:center; text-align:center; }
 .service-cta .service-top { align-self:stretch; }
 .service-cta>a { margin-top:8px; }
+
+/* ===== Professional Services Section ===== */
+.svc-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.svc-card { display:flex; flex-direction:column; background:#fff; border:1px solid #e9e8ee; border-radius:14px; padding:28px 24px; transition:.25s; }
+.svc-card:hover { transform:translateY(-6px); border-color:#7255e9; box-shadow:0 18px 40px #2c22511a; }
+
+.svc-icon { width:52px; height:52px; border-radius:12px; background:#f2efff; color:#7255e9; display:grid; place-items:center; margin-bottom:22px; transition:.25s; }
+.svc-icon svg { width:26px; height:26px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.svc-card:hover .svc-icon { background:#7255e9; color:#fff; }
+
+.svc-card h3 { font:700 17px/1.4 var(--display); margin:0 0 10px; }
+.svc-card p { font-size:14px; line-height:1.7; color:var(--muted); margin:0 0 22px; }
+.svc-card a { margin-top:auto; font-size:13px; font-weight:700; color:#7255e9; }
+.svc-card a span { display:inline-block; margin-left:6px; transition:.25s; }
+.svc-card:hover a span { transform:translateX(5px); }
+
+.svc-cta { display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-top:20px; padding:32px 36px; border-radius:14px; background:#201e29; color:#fff; }
+.svc-cta h3 { font:700 22px var(--display); margin:0 0 6px; }
+.svc-cta p { font-size:14px; color:#c4c0cb; margin:0; }
+
+@media (max-width:950px) { .svc-grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:560px) { .svc-grid { grid-template-columns:1fr; } .svc-cta { padding:26px 22px; } }
