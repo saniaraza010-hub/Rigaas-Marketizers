@@ -176,3 +176,7 @@
     left: 0;
     z-index: 2;
 }
+
+.about .principles article>span{position:static;margin:0}
+.about .principles h3{margin:18px 0 8px;padding:0}
+.about .principles p{padding:0}
