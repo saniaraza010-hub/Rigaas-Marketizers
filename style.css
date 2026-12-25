@@ -31,3 +31,8 @@
 
 @media (max-width:900px) { .au-grid { grid-template-columns:1fr 1fr; } }
 @media (max-width:560px) { .au-grid { grid-template-columns:1fr; } }
+
+.service-art.ads-art {
+  background: linear-gradient(135deg, #1877f2, #e1306c);
+  color: #fff;
+}
