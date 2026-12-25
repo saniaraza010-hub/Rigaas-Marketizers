@@ -50,3 +50,7 @@
 
 .service-art.fb-art>span { color:#fff; }
 .service-art.fb-art>b { display:none; }
+
+.services-grid .service-cta { grid-column:1 / -1; min-height:0; align-items:center; text-align:center; }
+.service-cta .service-top { align-self:stretch; }
+.service-cta>a { margin-top:8px; }
