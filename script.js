@@ -18,16 +18,21 @@ filterButtons.forEach(button=>button.addEventListener('click',()=>{
 }));
 const form=document.querySelector('#contact-form');
 const note=document.querySelector('#form-note');
-const agencyEmail='info@rigaasmarketizers.com'; // Change this to the inbox you want to receive inquiries at.
+const agencyEmail='info@rigaasmarketizers.com';
 if(form){
- form.addEventListener('submit',event=>{
+ note.textContent='We will reply to you by email.';
+ form.addEventListener('submit',async event=>{
   event.preventDefault();
-  if(!form.reportValidity())return;
-  const data=new FormData(form);
-  const subject=`Website inquiry — ${data.get('service')}`;
-  const body=[`Name: ${data.get('name')}`,`Email: ${data.get('email')}`,`Service: ${data.get('service')}`,'',`Project details:`,data.get('message')].join('\n');
-  note.textContent=`Opening your email app to send this inquiry to ${agencyEmail}.`;
-  window.location.href=`mailto:${agencyEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  note.textContent='Sending...';
+  try{
+   const res=await fetch(`https://formsubmit.co/ajax/${agencyEmail}`,{
+    method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+   const data=await res.json();
+   if(String(data.success)!=='true')throw new Error();
+   form.reset();
+   note.textContent='Thank you! Your message has been sent.';
+  }catch(e){
+   note.textContent='Message not sent. Please contact us on WhatsApp.';
+  }
  });
 }
-document.querySelector('#year').textContent=new Date().getFullYear();
