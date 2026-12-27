@@ -67,3 +67,46 @@
     </div>
   </div>
 </section>
+<footer class="ft">
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="ft-logo" href="#home"><span class="ft-mark">R<span>M</span></span><span>RIGAAS<small>MARKETIZERS</small></span></a>
+        <p>Strategy, creativity and data to help your business grow.</p>
+        <a class="btn ft-btn" href="#contact">Get free consultation <span>→</span></a>
+      </div>
+      <nav aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <nav aria-label="Services">
+        <h3>Services</h3>
+        <a href="#services">Branding &amp; Logo Design</a>
+        <a href="#services">Social Media Marketing</a>
+        <a href="#services">Paid Advertising</a>
+        <a href="#services">Website &amp; SEO</a>
+      </nav>
+      <div>
+        <h3>Contact Us</h3>
+        <a href="mailto:info@rigaasmarketizers.com">info@rigaasmarketizers.com</a>
+        <a href="https://wa.me/923143347552" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <p>Houston, Texas · Working globally</p>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Rigaas Marketizers. All rights reserved.</p>
+      <p>Designed &amp; developed by Saniya Raza</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923143347552" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2z"/></svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>
