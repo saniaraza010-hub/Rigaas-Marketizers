@@ -310,4 +310,44 @@ a.talk-item:hover{transform:translateX(6px);border-color:#ff8a1f}
 @media(max-width:950px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.ft{padding:48px 0 90px}.ft-grid{grid-template-columns:minmax(0,1fr);gap:30px}.ft-bottom{flex-direction:column}}
 
+/* ===== 1. Main orange buttons ===== */
+.btn,.nav-cta{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;border-radius:10px;font-weight:700;letter-spacing:.2px;transition:transform .2s,box-shadow .2s,background-color .2s,border-color .2s}
+.btn span,.nav-cta span{margin:0;transition:transform .2s}
+.btn:hover span,.nav-cta:hover span{transform:translateX(4px)}
+.hero .btn-primary,.srv-btn,.why2-btn,.faq2-btn,.talk-btn,.ft-btn,.nav-cta{background:linear-gradient(135deg,#ffa63d,#ff7a0f);color:#0f1e3d;border:1px solid transparent;box-shadow:0 8px 20px #ff8a1f40}
+.hero .btn-primary:hover,.srv-btn:hover,.why2-btn:hover,.faq2-btn:hover,.talk-btn:hover,.ft-btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 14px 30px #ff8a1f66}
 
+/* ===== 2. Shine effect ===== */
+.btn::after,.nav-cta::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(90deg,transparent,#ffffff73,transparent);transform:skewX(-20deg);transition:left .5s;pointer-events:none;z-index:-1}
+.btn:hover::after,.nav-cta:hover::after{left:130%}
+
+/* ===== 3. Hero outline button ===== */
+.hero .btn-outline{background:#ffffff0d;color:#fff;border:1px solid #ffffff66}
+.hero .btn-outline:hover{background:#fff;color:#0f1e3d;border-color:#fff}
+
+/* ===== 4. Header "Let's Talk" button ===== */
+.nav-cta{min-height:44px;padding:0 22px;font-size:14px}
+
+/* ===== 5. Services "Get a quote" button ===== */
+.srv-link{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1.5px solid var(--purple);border-radius:10px;transition:background-color .2s,color .2s}
+.srv-link span{margin:0}
+.srv-link:hover,.srv-card:hover .srv-link{background:var(--purple);color:#fff}
+
+/* ===== 6. Portfolio filter buttons ===== */
+.portfolio-filters{gap:10px}
+.portfolio-filters button{min-height:42px;padding:0 20px;border-radius:30px;border:1.5px solid #dfe6f3;background:#fff;color:#4b5568;font-size:13px;font-weight:600;transition:.2s}
+.portfolio-filters button:hover{background:#eef3ff;border-color:var(--purple);color:var(--purple);transform:translateY(-2px)}
+.portfolio-filters button.active{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 8px 18px #0f1e3d33}
+
+/* ===== 7. WhatsApp buttons ===== */
+.wa-float{transition:transform .2s,box-shadow .2s}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 12px 30px #25d36673}
+.faq2-wa{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:1.5px solid #25d366;border-radius:10px;transition:background-color .2s,color .2s}
+.faq2-wa:hover{background:#25d366;color:#0f1e3d}
+
+/* ===== 8. Keyboard focus ===== */
+.btn:focus-visible,.nav-cta:focus-visible,.srv-link:focus-visible,.portfolio-filters button:focus-visible,.faq2-wa:focus-visible,.wa-float:focus-visible{outline:3px solid #5b8cff;outline-offset:3px}
+
+/* ===== 9. Mobile ===== */
+@media(max-width:700px){.nav-cta{min-height:40px;padding:0 14px;font-size:13px}}
+@media(max-width:420px){.hero-buttons{flex-direction:column}.hero .hero-buttons .btn{width:100%;font-size:14px}}
