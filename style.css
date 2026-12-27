@@ -291,8 +291,7 @@ a.talk-item:hover{transform:translateX(6px);border-color:#ff8a1f}
 @media(max-width:600px){.talk-row{grid-template-columns:minmax(0,1fr);gap:0}.talk-form{padding:26px 18px}}
 
 /* Let's Talk aur footer ke beech space */
-.ft{margin-top:60px}
-@media(max-width:600px){.ft{margin-top:36px}}
+.talk{padding-bottom:150px}
 
 /* ===== Footer (new design) ===== */
 .ft{background:#081022;color:#aebbd6;border-top:4px solid #ff8a1f;padding:64px 0 24px}
