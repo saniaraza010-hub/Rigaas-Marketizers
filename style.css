@@ -310,6 +310,4 @@ a.talk-item:hover{transform:translateX(6px);border-color:#ff8a1f}
 @media(max-width:950px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.ft{padding:48px 0 90px}.ft-grid{grid-template-columns:minmax(0,1fr);gap:30px}.ft-bottom{flex-direction:column}}
 
-/* Let's Talk aur footer ke beech space */
-.talk{padding-bottom:90px}
-.ft{margin-top:60px}
+
