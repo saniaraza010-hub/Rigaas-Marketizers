@@ -12,3 +12,17 @@
 <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
+<div class="topbar"><div class="container topbar-inner"><span><i class="status-dot"></i> Your partner for smarter digital growth</span><a href="#contact">Get a free consultation <b>↗</b></a></div></div>
+  <header class="header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#home"><span class="logo-icon">R<span>M</span></span><span class="logo-text">RIGAAS<small>MARKETIZERS</small></span></a>
+    <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Our Services</a>
+      <a href="#portfolio">Our Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
