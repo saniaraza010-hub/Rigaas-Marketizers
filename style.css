@@ -233,3 +233,32 @@
 .why2-card p{font-size:14px;line-height:1.7;color:#c5d0e8;margin:0}
 @media(max-width:950px){.why2-grid{grid-template-columns:minmax(0,1fr);gap:40px}}
 @media(max-width:600px){.why2-cards{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== FAQ / Good to know (new design) ===== */
+.faq2{background:#f6f8fc}
+.faq2-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start}
+.faq2-side{position:sticky;top:104px}
+.faq2 h2{font:800 clamp(32px,3.8vw,46px)/1.18 var(--display);letter-spacing:-1.6px;margin:16px 0}
+.faq2 h2 em{display:block;font:inherit;letter-spacing:inherit;color:var(--purple)}
+.faq2-side>p{font-size:16px;line-height:1.75;color:var(--muted);margin:0 0 30px}
+.faq2-help{padding:28px;border-radius:18px;background:linear-gradient(130deg,#0f1e3d,#1d3f8f);color:#fff}
+.faq2-help h3{font:700 20px/1.35 var(--display);margin:0 0 8px}
+.faq2-help p{font-size:14px;line-height:1.7;color:#c5d0e8;margin:0 0 20px}
+.faq2-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.faq2-btn{background:#ff8a1f;color:#0f1e3d;padding:14px 20px}
+.faq2-wa{font-size:14px;font-weight:700;border-bottom:2px solid #25d366;padding-bottom:3px}
+.faq2-list{display:grid;gap:14px}
+.faq2 details{background:#fff;border:1px solid #e3e9f5;border-radius:14px;transition:border-color .2s,box-shadow .2s}
+.faq2 details:hover{border-color:#b9ccff}
+.faq2 details[open]{border-color:var(--purple);box-shadow:0 14px 34px #0f1e3d14}
+.faq2 summary{display:flex;align-items:center;gap:16px;padding:20px 22px;cursor:pointer;list-style:none;border-radius:14px}
+.faq2 summary::-webkit-details-marker{display:none}
+.faq2 summary:focus-visible{outline:3px solid #ff8a1f;outline-offset:2px}
+.faq2-num{font:800 13px var(--display);color:var(--purple)}
+.faq2-q{flex:1;font:700 16px/1.45 var(--display)}
+.faq2-icon{flex:none;width:34px;height:34px;border-radius:50%;background:#eef3ff;color:var(--purple);display:grid;place-items:center;font-size:20px;transition:transform .25s,background .25s}
+.faq2-icon::before{content:"+"}
+.faq2 details[open] .faq2-icon{background:var(--purple);color:#fff;transform:rotate(45deg)}
+.faq2 details p{font-size:14px;line-height:1.8;color:var(--muted);margin:0;padding:0 22px 22px 54px}
+@media(max-width:950px){.faq2-grid{grid-template-columns:minmax(0,1fr);gap:36px}.faq2-side{position:static}}
+@media(max-width:600px){.faq2 summary{gap:12px;padding:16px}.faq2-q{font-size:14px}.faq2 details p{padding:0 16px 18px}.faq2-help{padding:22px}}
