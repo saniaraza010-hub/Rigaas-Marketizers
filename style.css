@@ -289,3 +289,23 @@ a.talk-item:hover{transform:translateX(6px);border-color:#ff8a1f}
 .talk-note{font-size:13px;text-align:center;color:var(--muted);margin:14px 0 0}
 @media(max-width:950px){.talk-grid{grid-template-columns:minmax(0,1fr);gap:40px}}
 @media(max-width:600px){.talk-row{grid-template-columns:minmax(0,1fr);gap:0}.talk-form{padding:26px 18px}}
+
+/* ===== Footer (new design) ===== */
+.ft{background:#081022;color:#aebbd6;border-top:4px solid #ff8a1f;padding:64px 0 24px}
+.ft-grid{display:grid;grid-template-columns:1.5fr .8fr 1fr 1.3fr;gap:40px;padding-bottom:44px}
+.ft-logo{display:flex;align-items:center;gap:12px;color:#fff;font:800 16px/1 var(--display);letter-spacing:1.5px}
+.ft-logo small{display:block;font:600 9px 'DM Sans',sans-serif;letter-spacing:3px;color:#8896b5;margin-top:6px}
+.ft-mark{width:44px;height:44px;border-radius:12px;background:#fff;color:#0f1e3d;display:flex;align-items:center;justify-content:center;letter-spacing:-1px}
+.ft-mark span{color:#ff8a1f}
+.ft p{font-size:14px;line-height:1.7;margin:0 0 12px}
+.ft-brand>p{max-width:280px;margin:20px 0}
+.ft-btn{background:#ff8a1f;color:#0f1e3d;padding:13px 20px}
+.ft h3{font:700 15px var(--display);color:#fff;margin:0 0 20px}
+.ft-grid nav a,.ft-grid h3~a{display:block;width:fit-content;max-width:100%;font-size:14px;margin-bottom:13px;overflow-wrap:anywhere;transition:color .2s,transform .2s}
+.ft-grid nav a:hover,.ft-grid h3~a:hover{color:#ff8a1f;transform:translateX(4px)}
+.ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #ffffff1a;padding-top:22px;font-size:13px}
+.ft-bottom p{font-size:13px;margin:0}
+.ft-bottom a{color:#fff;font-weight:700}
+.ft-bottom a:hover{color:#ff8a1f}
+@media(max-width:950px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ft{padding:48px 0 90px}.ft-grid{grid-template-columns:minmax(0,1fr);gap:30px}.ft-bottom{flex-direction:column}}
