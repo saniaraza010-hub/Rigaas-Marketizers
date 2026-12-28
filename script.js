@@ -36,3 +36,17 @@ if(form){
   }
  });
 }
+
+const workLinks=document.querySelectorAll('.work-link');
+if(workLinks.length){
+ const box=document.createElement('dialog');
+ box.className='lightbox';
+ box.innerHTML='<button aria-label="Close">&times;</button><img alt="">';
+ document.body.appendChild(box);
+ const big=box.querySelector('img');
+ workLinks.forEach(link=>link.addEventListener('click',event=>{
+  event.preventDefault();
+  big.src=link.href;big.alt=link.dataset.title;box.showModal();
+ }));
+ box.addEventListener('click',event=>{if(event.target!==big)box.close();});
+}
