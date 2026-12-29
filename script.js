@@ -50,3 +50,21 @@ if(workLinks.length){
  }));
  box.addEventListener('click',event=>{if(event.target!==big)box.close();});
 }
+
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduceMotion&&'IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+  let delay=0;
+  entries.forEach(entry=>{
+   if(!entry.isIntersecting)return;
+   const el=entry.target;
+   observer.unobserve(el);
+   el.animate([{opacity:0,translate:'0 30px'},{opacity:1,translate:'0 0'}],
+    {duration:600,delay,easing:'ease-out',fill:'backwards'});
+   el.style.opacity='';
+   delay+=90;
+  });
+ },{threshold:0.1});
+ document.querySelectorAll('.abt-grid>div,.abt-cards article,.srv-head,.srv-card,.srv-cta,.why2-copy,.why2-card,.section-heading,.work-card,.faq2-side,.faq2-list details,.talk-info,.talk-form')
+  .forEach(el=>{el.style.opacity='0';observer.observe(el);});
+}
