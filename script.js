@@ -68,3 +68,12 @@ if(!reduceMotion&&'IntersectionObserver' in window){
  document.querySelectorAll('.abt-grid>div,.abt-cards article,.srv-head,.srv-card,.srv-cta,.why2-copy,.why2-card,.section-heading,.work-card,.faq2-side,.faq2-list details,.talk-info,.talk-form')
   .forEach(el=>{el.style.opacity='0';observer.observe(el);});
 }
+
+if(matchMedia('(pointer:fine)').matches){
+ document.querySelectorAll('a[href^="mailto:"]').forEach(link=>{
+  const email=link.getAttribute('href').replace('mailto:','');
+  link.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(email);
+  link.target='_blank';
+  link.rel='noopener';
+ });
+}
